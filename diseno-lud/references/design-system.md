@@ -1,0 +1,9 @@
+# Guía visual
+
+## Industrial Experience
+Inspirado en la referencia de acero: un mundo oscuro y el cian como luz funcional, no como pintura. Hero 3–6rem con tracking -0.045em, máximo 980px, columna de lectura 640px, secciones 96–150px; texto principal 16–18px. Tokens: fondo #04080F, superficie #0C131C, titular #F2F7F9, texto #C9D4DD, secundario #7F8E9C, luz #5FD0E8, borde rgba(255,255,255,.08). Radios 18–32px. Barra sticky translúcida con fallback opaco; botones pill; diagramas materiales en CSS/SVG. Interacciones inspiradas en corte de acero, diagnóstico con switches y anillo, antes/después, calculadora por dimensiones y ruta de implementación. Usa una visual protagonista.
+
+## Executive Editorial
+Inspirado en la propuesta de colaboración: hero de marca dominante, canvas claro, placas oscuras solamente para activos que lo requieran. Máximo 1180px, rejilla de 12 columnas como principio, secciones 52–72px. Tokens: navy #040B41, azul #0750E5, azul suave #E9F4FF, fondo #F5F7FA, superficie #FFFFFF, texto #121A2B, secundario #4F5A75, borde #E6EBF2, carbono #0C1019, cian #A8E8F2. Radios 20px tarjetas y 12px controles; sombra 0 12px 36px rgba(4,11,65,.08). h1 2.4–4.6rem; h2 1.75–2.6rem. Flujo seleccionable, demo con pestañas y estado, escenarios con slider, barras de distribución, hitos, acordeones, modo presentación. 
+## Componentes y QA
+Navegación sticky, hero, diagramas SVG, segmented controls, stepper, feedback de acción, tabla responsiva, comparador, acordeón, CTA. Usa solo los necesarios. Tipografía system-ui / -apple-system / Segoe UI; números tabulares. Móvil: colapsa grids y flujos sin recortes, tablas con scroll local, safe areas iOS, controles de 44px. Teclado y foco visibles; evita comunicar estado solo con color. Contraste WCAG AA como objetivo. No presentes cifras estimadas como hechos. Revisa carga sin red, dependencia de assets, resize, errores y reduced motion.
